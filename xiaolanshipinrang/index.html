@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小蓝视频_高清短视频在线观看_小蓝视频官方入口</title>
+<meta name="description" content="小蓝视频是专注高清短视频观看与创作的品牌平台，提供小蓝视频官网入口、内容分类、创作指南与常见问题，随时随地流畅观看。">
+<meta name="keywords" content="小蓝视频,高清短视频,小蓝视频官网,小蓝视频在线观看">
+<meta name="theme-color" content="#0b3fa8">
+<link rel="canonical" href="https://www.xiaolan-video.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小蓝视频",
+  "url": "https://www.xiaolan-video.example/",
+  "description": "小蓝视频是专注高清短视频观看与创作的品牌平台，提供内容分类、创作指南与常见问题。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xiaolan-video.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "小蓝视频",
+  "url": "https://www.xiaolan-video.example/",
+  "logo": "https://www.xiaolan-video.example/logo.png",
+  "sameAs": [
+    "https://www.xiaolan-video.example/about"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0b3fa8;
+  --brand-2:#1f7ae0;
+  --brand-3:#63c2f5;
+  --ink:#101d33;
+  --ink-2:#41506b;
+  --bg:#f3f6fc;
+  --card:#ffffff;
+  --line:#dbe4f4;
+  --ok:#0d9b6c;
+  --warn:#e0720a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(11,63,168,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:1rem;top:1rem;z-index:99;background:#fff;padding:.5rem 1rem;border-radius:8px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.65rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--ink);letter-spacing:.5px;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+}
+.logo span.blue{color:var(--brand);}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:#e8f0fd;color:var(--brand);text-decoration:none;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.6rem 1.15rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+  background:var(--brand);color:#fff;font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(11,63,168,.28);text-decoration:none;}
+.btn.ghost{background:#fff;color:var(--brand);border-color:#c3d6f7;}
+.btn.ghost:hover{background:#eef4ff;}
+.hamburger{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--brand);}
+
+/* hero */
+.hero{
+  background:radial-gradient(1200px 500px at 15% -10%,#cfe3ff 0%,transparent 60%),
+             linear-gradient(160deg,#0b3fa8 0%,#1a5cc8 52%,#2f8fe0 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2;}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.3;margin:.2rem 0 .9rem;font-weight:800;}
+.hero p.lead{font-size:1.03rem;color:#e2ecff;margin:0 0 1.5rem;max-width:44rem;}
+.pill{
+  display:inline-block;padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);margin-bottom:.6rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.4rem;}
+.hero-cta .btn{background:#fff;color:var(--brand);}
+.hero-cta .btn.outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.hero-cta .btn.outline:hover{background:rgba(255,255,255,.14);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;}
+.hero-stats div strong{display:block;font-size:1.4rem;font-weight:800;color:#fff;}
+.hero-stats div span{font-size:.84rem;color:#cfe0ff;}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:20px;padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.86rem;color:#dbe8ff;margin-top:.7rem;}
+
+/* sections */
+section{padding:3.2rem 0;}
+section:nth-of-type(even){background:#eaf1fc;}
+.sec-head{max-width:52rem;margin-bottom:1.9rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .5rem;letter-spacing:.3px;}
+.sec-head p{color:var(--ink-2);margin:0;font-size:1rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;color:var(--brand);
+  background:#dbe9ff;padding:.22rem .7rem;border-radius:999px;margin-bottom:.6rem;letter-spacing:.5px;
+}
+
+/* cards grid */
+.grid{display:grid;gap:1.25rem;}
+.grid.c4{grid-template-columns:repeat(4,1fr);}
+.grid.c3{grid-template-columns:repeat(3,1fr);}
+.grid.c2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .25s,border-color .2s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#a9c6f3;}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card h3{font-size:1.05rem;margin:0;}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem;line-height:1.7;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:#eaf2ff;border-radius:999px;padding:.1rem .6rem;width:max-content;
+}
+.card .meta{margin-top:auto;padding-top:.6rem;display:flex;align-items:center;gap:.5rem;font-size:.84rem;color:var(--ink-2);border-top:1px dashed var(--line);}
+.like{
+  margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.22rem .6rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:all .2s;
+}
+.like:hover{border-color:var(--brand-2);color:var(--brand);}
+.like.on{background:#e6f6ef;border-color:#9dd9c3;color:var(--ok);font-weight:700;}
+
+/* filter */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.searchbox{display:flex;gap:.5rem;margin-left:auto;}
+.searchbox input{
+  padding:.48rem .9rem;border-radius:12px;border:1px solid var(--line);font-size:.9rem;
+  font-family:inherit;min-width:12rem;background:#fff;color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(99,194,245,.35);}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line);}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.feat{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem;transition:box-shadow .25s,transform .2s;}
+.feat:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.feat .ico{width:44px;height:44px;border-radius:12px;background:#e6f0ff;display:grid;place-items:center;font-size:1.2rem;margin-bottom:.8rem;}
+.feat h3{margin:0 0 .4rem;font-size:1.05rem;}
+.feat p{margin:0;color:var(--ink-2);font-size:.93rem;}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.step{background:#fff;border-radius:var(--radius);padding:1.3rem 1.15rem;border:1px solid var(--line);position:relative;}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.1rem;
+  width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;box-shadow:0 6px 14px rgba(11,63,168,.3);
+}
+.step h3{margin:.9rem 0 .35rem;font-size:1.02rem;}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* article */
+.article{display:grid;grid-template-columns:1.35fr .65fr;gap:2rem;align-items:start;}
+.article-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.7rem;}
+.article-main h2{font-size:1.5rem;margin:0 0 1rem;}
+.article-main h3{font-size:1.08rem;margin:1.6rem 0 .5rem;}
+.article-main p{margin:0 0 .9rem;color:var(--ink-2);}
+.article-main ul{padding-left:1.2rem;color:var(--ink-2);}
+.article-main li{margin:.35rem 0;}
+.share-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;padding-top:1rem;border-top:1px dashed var(--line);}
+.side{display:flex;flex-direction:column;gap:1rem;}
+.side-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem;}
+.side-box h3{font-size:1rem;margin:0 0 .7rem;}
+.side-box p{font-size:.9rem;color:var(--ink-2);margin:0 0 .6rem;}
+.side-box .mini{display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed var(--line);}
+.side-box .mini:last-child{border-bottom:none;}
+.side-box .mini img{width:74px;height:52px;object-fit:cover;border-radius:9px;flex:none;}
+.side-box .mini span{font-size:.88rem;font-weight:600;color:var(--ink);line-height:1.5;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.65rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:#f4f8ff;}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .25s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;border-top:1px solid transparent;}
+.faq-item.open .faq-a{max-height:400px;border-top-color:var(--line);}
+.faq-a p{margin:0;padding:1rem 1.1rem;color:var(--ink-2);font-size:.93rem;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1rem;}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);font-weight:800;}
+.stat span{font-size:.88rem;color:var(--ink-2);}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#0b3fa8,#2f8fe0);color:#fff;border-radius:20px;
+  padding:2.2rem;display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:1.5rem;}
+.cta p{margin:0;color:#dce9ff;font-size:.97rem;}
+.cta .btn{background:#fff;color:var(--brand);}
+
+/* footer */
+footer.site{background:#0a1c3d;color:#b9c9e6;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;}
+.foot-grid li{margin:.4rem 0;font-size:.9rem;}
+.foot-grid a{color:#b9c9e6;}
+.foot-grid a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid #1e355f;margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8ea6cd;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0a1c3d;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;z-index:99;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 26px rgba(10,28,61,.4);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(10,28,61,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal.show{display:grid;}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box h3{margin:0 0 .6rem;}
+.modal-box p{color:var(--ink-2);font-size:.93rem;margin:0 0 1rem;}
+.modal-box label{display:block;font-size:.86rem;font-weight:700;margin-bottom:.35rem;}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;font-family:inherit;
+  font-size:.92rem;margin-bottom:.85rem;background:#fff;color:var(--ink);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+
+#topBtn{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;display:none;
+  box-shadow:0 10px 24px rgba(11,63,168,.4);z-index:60;
+}
+#topBtn.show{display:block;}
+#topBtn:hover{background:#0a358e;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid.c4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .article{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .hamburger{display:block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1.1rem 1rem;display:none;box-shadow:0 12px 24px rgba(11,63,168,.12);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{padding:.7rem .6rem;}
+  .grid.c4,.grid.c3,.grid.c2,.feature-list,.steps{grid-template-columns:1fr;}
+  .searchbox{margin-left:0;width:100%;}
+  .searchbox input{flex:1;min-width:0;}
+  section{padding:2.3rem 0;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .article-main{padding:1.2rem;}
+  .cta{padding:1.5rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  .hero-stats{gap:1rem;}
+  .hero-stats div strong{font-size:1.15rem;}
+  body{font-size:15px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="小蓝视频 首页">
+      <span class="mark">蓝</span>
+      <span>小蓝<span class="blue">视频</span></span>
+    </a>
+    <button class="hamburger" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#channels">内容频道</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#create">创作指南</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">小蓝视频 · 高清短视频平台</span>
+      <h1>小蓝视频，让每一段高清短视频都被认真看见</h1>
+      <p class="lead">小蓝视频专注于高清短视频的在线观看与内容创作支持，覆盖生活记录、知识分享、影像美学、城市漫游等多元频道。无论你是在通勤途中，还是夜晚的沙发上，打开小蓝视频官方入口，就能获得流畅、清晰、有温度的观看体验。</p>
+      <div class="hero-cta">
+        <a class="btn" href="#channels">浏览内容频道</a>
+        <a class="btn outline" href="#create">了解创作指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>4K</strong><span>自适应清晰度</span></div>
+        <div><strong>12+</strong><span>内容频道分类</span></div>
+        <div><strong>秒开</strong><span>智能预加载体验</span></div>
+      </div>
+    </div>
+    <figure class="hero-card" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=70" alt="小蓝视频创作团队在城市街头拍摄高清短视频的现场画面" loading="lazy" width="900" height="560">
+      <figcaption>小蓝视频的现场拍摄：自然光下的城市街头影像记录。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="channels">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">内容频道</span>
+      <h2>小蓝视频精选频道，按兴趣找到想看的内容</h2>
+      <p>小蓝视频将海量短视频内容分成清晰的频道，从生活日常到知识科普，从人文影像到城市漫游。你可以用下方标签快速筛选，也可以直接搜索关键词。</p>
+    </div>
+
+    <div class="tools" role="group" aria-label="频道筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="life">生活记录</button>
+      <button class="chip" data-filter="know">知识分享</button>
+      <button class="chip" data-filter="city">城市漫游</button>
+      <button class="chip" data-filter="visual">影像美学</button>
+      <div class="searchbox">
+        <label class="skip" for="q">搜索小蓝视频内容</label>
+        <input id="q" type="search" placeholder="搜索频道或内容关键词">
+        <button class="btn ghost" id="qBtn" type="button">搜索</button>
+      </div>
+    </div>
+
+    <div class="grid c4" id="cardGrid">
+      <article class="card" data-cat="life">
+        <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=640&q=70" alt="小蓝视频生活记录频道中的清晨厨房场景" loading="lazy" width="640" height="400">
+        <div class="body">
+          <span class="tag">生活记录</span>
+          <h3>清晨六点的厨房</h3>
+          <p>用三分钟记录做早餐的全过程，小蓝视频的镜头把日常的烟火气拍得干净利落。</p>
+          <div class="meta">
+            <span>12 万次观看</span>
+            <button class="like" type="button" aria-pressed="false">♡ 328</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="know">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=640&q=70" alt="小蓝视频知识分享频道中讲师讲解城市交通的知识短视频画面" loading="lazy" width="640" height="400">
+        <div class="body">
+          <span class="tag">知识分享</span>
+          <h3>三分钟看懂地铁换乘设计</h3>
+          <p>把复杂的城市交通逻辑拆成三个画面，小蓝视频让知识型短视频也能轻松理解。</p>
+          <div class="meta">
+            <span>8.6 万次观看</span>
+            <button class="like" type="button" aria-pressed="false">♡ 214</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="city">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=640&q=70" alt="小蓝视频城市漫游频道中的傍晚城市天际线高清画面" loading="lazy" width="640" height="400">
+        <div class="body">
+          <span class="tag">城市漫游</span>
+          <h3>傍晚的城市天际线</h3>
+          <p>跟着小蓝视频的运镜走过一座城的黄昏，从老街到江边，光线一路变化。</p>
+          <div class="meta">
+            <span>15 万次观看</span>
+            <button class="like" type="button" aria-pressed="false">♡ 452</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="小蓝视频影像美学频道中的电影感构图与镜头光影" loading="lazy" width="640" height="400">
+        <div class="body">
+          <span class="tag">影像美学</span>
+          <h3>电影感构图的四个习惯</h3>
+          <p>层次、留白、光线方向与运动节奏，小蓝视频整理出可直接套用的拍摄习惯。</p>
+          <div class="meta">
+            <span>6.2 万次观看</span>
+            <button class="like" type="button" aria-pressed="false">♡ 176</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="life">
+        <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=640&q=70" alt="小蓝视频生活记录频道中朋友聚会的温馨场面" loading="lazy" width="640" height="400">
+        <div class="body">
+          <span class="tag">生活记录</span>
+          <h3>周末的阳台小聚</h3>
+          <p>一张小桌子、几杯饮料、一段轻音乐，小蓝视频把周末的松弛感完整保留下来。</p>
+          <div class="meta">
+            <span>9.4 万次观看</span>
+            <button class="like" type="button" aria-pressed="false">♡ 267</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="know">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=640&q=70" alt="小蓝视频知识分享频道中多人讨论学习方法与笔记" loading="lazy" width="640" height="400">
+        <div class="body">
+          <span class="tag">知识分享</span>
+          <h3>把一本书讲成 60 秒</h3>
+          <p>小蓝视频的创作者用结构化叙事压缩信息密度，让碎片时间也能完成一次学习。</p>
+          <div class="meta">
+            <span>7.1 万次观看</span>
+            <button class="like" type="button" aria-pressed="false">♡ 198</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="city">
+        <img src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60e?auto=format&fit=crop&w=640&q=70" alt="小蓝视频城市漫游频道的清晨街道与骑行人的画面" loading="lazy" width="640" height="400">
+        <div class="body">
+          <span class="tag">城市漫游</span>
+          <h3>骑行穿过老城清晨</h3>
+          <p>低速运动镜头配上现场声，小蓝视频让观众像跟着骑行者一起穿过街巷。</p>
+          <div class="meta">
+            <span>11 万次观看</span>
+            <button class="like" type="button" aria-pressed="false">♡ 301</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="visual">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=640&q=70" alt="小蓝视频影像美学频道中相机取景与光影细节特写" loading="lazy" width="640" height="400">
+        <div class="body">
+          <span class="tag">影像美学</span>
+          <h3>逆光里的一层薄雾</h3>
+          <p>如何用自然光拍出层次感，小蓝视频给出了从测光到调色的完整思路。</p>
+          <div class="meta">
+            <span>5.8 万次观看</span>
+            <button class="like" type="button" aria-pressed="false">♡ 149</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="empty" id="emptyTip" hidden>没有找到匹配的内容，换个关键词试试，或点击"全部"查看小蓝视频所有频道。</div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">平台特色</span>
+      <h2>为什么选择小蓝视频</h2>
+      <p>小蓝视频把观看体验放在第一位：清晰度自适应、加载速度快、界面干净、操作简单。我们相信好的短视频平台应该让内容自己说话。</p>
+    </div>
+    <div class="feature-list">
+      <div class="feat">
+        <div class="ico" aria-hidden="true">🎞️</div>
+        <h3>自适应清晰度</h3>
+        <p>从 480P 到 4K，小蓝视频会根据当前网络实时切换分辨率，弱网时优先保证连续播放，不让你等缓冲。</p>
+      </div>
+      <div class="feat">
+        <div class="ico" aria-hidden="true">⚡</div>
+        <h3>智能预加载</h3>
+        <p>小蓝视频在播放前完成首帧预取，列表滑动时自动缓存下一条内容，点开即播，减少等待。</p>
+      </div>
+      <div class="feat">
+        <div class="ico" aria-hidden="true">🧭</div>
+        <h3>清晰的频道导航</h3>
+        <p>频道分类不堆叠、不混乱，小蓝视频用直观的标签体系帮你快速定位想看的内容方向。</p>
+      </div>
+      <div class="feat">
+        <div class="ico" aria-hidden="true">🛡️</div>
+        <h3>内容安全机制</h3>
+        <p>小蓝视频设有内容审核与举报反馈通道，保证页面整洁、推荐准确，营造安心的观看环境。</p>
+      </div>
+      <div class="feat">
+        <div class="ico" aria-hidden="true">📱</div>
+        <h3>多端适配</h3>
+        <p>手机、平板、桌面浏览器均采用响应式布局，小蓝视频在任何屏幕上都保持舒适的阅读与观看比例。</p>
+      </div>
+      <div class="feat">
+        <div class="ico" aria-hidden="true">🎨</div>
+        <h3>创作者友好</h3>
+        <p>从封面建议到标题规范，小蓝视频为创作者提供可落地的参考，让好内容更容易被看见。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="create">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">创作指南</span>
+      <h2>在小蓝视频发布作品的四步流程</h2>
+      <p>如果你也喜欢用镜头记录生活，小蓝视频提供了清晰的创作路径。以下四个步骤帮助你把一段素材变成一条完整的高清短视频。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>确定主题</h3>
+        <p>先想清楚这条小蓝视频要传达的一个核心感受，是温暖、是好奇，还是一个具体知识点。主题越清晰，拍摄越有方向。</p>
+      </div>
+      <div class="step">
+        <h3>准备素材</h3>
+        <p>用手机或相机拍摄 5 到 12 个有效镜头，注意光线稳定、构图简洁，尽量保留现场环境声。</p>
+      </div>
+      <div class="step">
+        <h3>剪辑节奏</h3>
+        <p>小蓝视频建议前 3 秒给出画面钩子，中段控制每 2 到 4 秒一个视觉变化，结尾留出情绪落点。</p>
+      </div>
+      <div class="step">
+        <h3>发布优化</h3>
+        <p>选择贴切的频道标签，写好标题与封面说明，再上传到小蓝视频，让推荐系统更准确地理解你的内容。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">行业观察</span>
+      <h2>小蓝视频观察：短视频观看习惯正在发生的变化</h2>
+      <p>围绕高清短视频的观看方式、内容形态与创作工具，小蓝视频整理了几条值得注意的行业趋势，帮助观众与创作者同步理解当下的内容环境。</p>
+    </div>
+
+    <div class="article">
+      <div class="article-main">
+        <h2>从"刷"到"看"，高清短视频进入了更讲究的阶段</h2>
+        <p>过去几年，短视频的消费习惯以快速滑动为主，用户更在意信息的即时获取。而在 2026 年，越来越多观众开始愿意为画质、构图与声音停留。小蓝视频在内容运营中观察到，具有明确视觉语言的作品，完播率往往更高，观众也更愿意反复观看。</p>
+
+        <h3>更长的停留，来自更稳定的画面</h3>
+        <p>小蓝视频的播放数据说明，当清晰度稳定、没有明显卡顿时，观众对中长时长短视频的接受度显著提升。一段 90 秒的城市漫游视频，如果镜头运动平稳、环境声完整，往往能获得比碎片化快剪更高的点赞与收藏。</p>
+
+        <h3>知识型内容进入"可视化"阶段</h3>
+        <p>知识分享类内容不再只依赖口播。小蓝视频的创作者开始大量使用示意图、实拍对比与动态标注，把抽象概念转成可看见的画面。这种变化降低了理解门槛，也提升了内容的复看价值。</p>
+
+        <h3>创作者工具的轻量化</h3>
+        <p>拍摄设备不再追求复杂，手机配合稳定器、一支定向麦克风，已经能满足大多数小蓝视频作品的制作需求。平台侧的剪辑模板与自动字幕功能，让从拍摄到发布的周期从数天缩短到数小时。</p>
+
+        <h3>值得关注的三个信号</h3>
+        <ul>
+          <li>观众对"画面干净、声音清楚"的基础体验提出更高要求，小蓝视频把清晰度自适应作为默认策略。</li>
+          <li>内容标签的准确性直接影响推荐效果，创作者需要更认真对待频道归属与关键词描述。</li>
+          <li>评论区与收藏功能的互动价值上升，小蓝视频鼓励创作者在结尾留下具体的讨论问题。</li>
+        </ul>
+
+        <div class="share-row">
+          <button class="btn ghost" id="copyLink" type="button">复制本页链接</button>
+          <button class="btn ghost" id="shareTip" type="button">分享给小蓝视频好友</button>
+          <button class="btn ghost" id="favBtn" type="button" aria-pressed="false">☆ 收藏这篇观察</button>
+        </div>
+      </div>
+
+      <aside class="side" aria-label="延伸阅读">
+        <div class="side-box">
+          <h3>延伸阅读</h3>
+          <div class="mini">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=200&q=60" alt="小蓝视频推荐阅读中的夜空与山脊影像" loading="lazy" width="200" height="140">
+            <span>夜景拍摄的曝光取舍：小蓝视频经验谈</span>
+          </div>
+          <div class="mini">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=200&q=60" alt="小蓝视频推荐阅读中的桌面与书本静物画面" loading="lazy" width="200" height="140">
+            <span>用固定机位讲好一个完整故事</span>
+          </div>
+          <div class="mini">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=200&q=60" alt="小蓝视频推荐阅读中的演出现场灯光画面" loading="lazy" width="200" height="140">
+            <span>现场声对于短视频情绪的决定作用</span>
+          </div>
+        </div>
+        <div class="side-box">
+          <h3>快速数据</h3>
+          <p>小蓝视频内容库中，城市漫游与生活记录两类作品的日均新增占比接近四成，知识分享类作品的收藏率表现突出。</p>
+          <p style="margin-bottom:0">90 秒以内的短视频，在移动端依然是观看完成度最高的时长区间。</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">数据一览</span>
+      <h2>小蓝视频平台基础数据</h2>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>12</strong><span>内容频道分类</span></div>
+      <div class="stat"><strong>4K</strong><span>最高支持清晰度</span></div>
+      <div class="stat"><strong>3 秒</strong><span>平均首帧起播时间</span></div>
+      <div class="stat"><strong>99.2%</strong><span>播放服务可用率</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于小蓝视频的常见疑问</h2>
+      <p>以下是观众与创作者最常询问的几个问题，点击标题即可展开查看。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">小蓝视频的官网入口在哪里访问？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>你可以通过搜索引擎检索"小蓝视频官网"，或直接访问本页面所示的品牌地址。建议收藏本页，以便随时进入小蓝视频的频道列表与创作指南。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">小蓝视频支持哪些清晰度播放？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>小蓝视频支持 480P、720P、1080P 与 4K 多档清晰度，并会根据当前网络状况自动切换。你也可以在播放器内手动锁定某一档清晰度。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">在手机上观看小蓝视频会卡顿吗？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>小蓝视频采用自适应码率与首帧预加载策略，在常规移动网络下可以保持连续播放。若出现卡顿，可尝试切换清晰度或检查当前网络连接质量。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何向小蓝视频投稿自己的作品？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>点击页面中的投稿入口按钮，填写作品标题、频道归属与简短说明即可。小蓝视频会在审核后给出反馈，建议提前准备好封面图与清晰的素材文件。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">小蓝视频如何处理不当内容？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>小蓝视频设有内容审核机制与举报反馈通道。发现不当内容时，可通过页面反馈入口提交说明，平台会在收到后及时核查处理。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>加入小蓝视频的内容社区</h2>
+        <p>无论你是想看高清短视频的观众，还是希望被更多人看见的创作者，小蓝视频都欢迎你。提交你的作品信息，或写下你对平台的建议，我们会认真阅读每一条反馈。</p>
+      </div>
+      <div>
+        <button class="btn" id="submitBtn" type="button">打开投稿入口</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>小蓝视频</h4>
+        <p style="font-size:.9rem;line-height:1.8;margin:0">小蓝视频是专注高清短视频观看与创作支持的品牌平台，持续为用户提供清晰、稳定、有温度的内容体验。</p>
+      </div>
+      <div>
+        <h4>频道导航</h4>
+        <ul>
+          <li><a href="#channels">全部频道</a></li>
+          <li><a href="#channels">生活记录</a></li>
+          <li><a href="#channels">知识分享</a></li>
+          <li><a href="#channels">城市漫游</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作支持</h4>
+        <ul>
+          <li><a href="#create">创作指南</a></li>
+          <li><a href="#news">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#contact">用户反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小蓝视频 · 高清短视频在线观看与创作平台</span>
+      <span>小蓝视频，让好内容被认真看见</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">小蓝视频投稿入口</h3>
+    <p>填写作品基本信息，我们会把你的小蓝视频作品加入审核队列，并尽快给出反馈。</p>
+    <label for="mTitle">作品标题</label>
+    <input id="mTitle" type="text" placeholder="例如：傍晚的城市天际线">
+    <label for="mCat">频道归属</label>
+    <input id="mCat" type="text" placeholder="生活记录 / 知识分享 / 城市漫游 / 影像美学">
+    <label for="mDesc">简短说明</label>
+    <textarea id="mDesc" rows="3" placeholder="用一两句话说明这条小蓝视频作品想表达什么"></textarea>
+    <div class="modal-actions">
+      <button class="btn ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn" id="modalOk" type="button">提交给小蓝视频</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* 频道筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var qInput = document.getElementById('q');
+  var qBtn = document.getElementById('qBtn');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (qInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var catOk = (activeFilter === 'all') || (c.dataset.cat === activeFilter);
+      var text = c.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      ch.classList.add('active');
+      activeFilter = ch.dataset.filter;
+      applyFilter();
+    });
+  });
+  qBtn.addEventListener('click', function(){
+    applyFilter();
+    toast(qInput.value.trim() ? '已按关键词筛选小蓝视频内容' : '已显示全部频道');
+  });
+  qInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var m = btn.textContent.match(/\d+/);
+      var n = m ? parseInt(m[0],10) : 0;
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = (on ? '♥ ' : '♡ ') + (on ? n+1 : Math.max(n-1,0));
+      if(on) toast('已为这条小蓝视频内容点赞');
+    });
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.textContent = on ? '☆ 收藏这篇观察' : '★ 已收藏这篇观察';
+    toast(on ? '已取消收藏' : '已收藏，稍后可在小蓝视频阅读列表查看');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('小蓝视频页面链接已复制'); })
+      .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('小蓝视频页面链接已复制'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    toast('分享提示：复制链接后发送给好友，即可一起看小蓝视频');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('mTitle').focus();
+  });
+  document.getElementById('modalCancel').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  document.getElementById('modalOk').addEventListener('click', function(){
+    var t = document.getElementById('mTitle').value.trim();
+    modal.classList.remove('show');
+    toast(t ? '投稿已提交：' + t + '（小蓝视频审核中）' : '请先填写作品标题再提交');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
